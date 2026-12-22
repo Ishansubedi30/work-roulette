@@ -1,0 +1,4 @@
+:root{--wood:#321c14;--dark:#1a0d09;--paper:#f6e4bd;--brass:#eab04a;--rust:#bd432a;--sage:#9dbd78;--mute:#c9ad8b;--edge:#6e452a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/1.5 Figtree,system-ui,sans-serif;color:var(--paper);background:radial-gradient(ellipse at 70% 0,#5a2c2088,#0000 60%),#180c09;min-height:100vh;color-scheme:dark}
+main{max-width:1180px;margin:auto;padding:clamp(12px,2.5vw,28px);display:grid;grid-template-columns:minmax(300px,370px) minmax(0,1fr);gap:20px;align-items:start}

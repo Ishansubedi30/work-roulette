@@ -1,0 +1,12 @@
+#toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));translate:-50% 0;z-index:10;display:flex;gap:12px;align-items:center;background:var(--paper);color:var(--dark);padding:8px 8px 8px 16px;border-radius:12px;width:max-content;max-width:92vw;animation:in .25s}
+#toast[hidden]{display:none}
+#toast button{color:var(--paper)}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:9}
+.hole{position:absolute;width:220px;height:220px;margin:-110px;animation:hole .15s both}
+.flash{animation:flash .25s}
+.shake{animation:shake .3s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+@keyframes beat{50%{transform:scale(1.04)}}
+@keyframes hole{from{transform:scale(2);opacity:0}}
+@keyframes flash{from{background:#fff3c499}}
+@keyframes shake{25%{translate:-12px 7px}50%{translate:10px -8px}75%{translate:-6px -4px}}

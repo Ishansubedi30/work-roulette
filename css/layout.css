@@ -1,0 +1,11 @@
+/* navbar link, instructions and footer */
+.tools nav a,footer a{color:var(--paper);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:9px;border:1px solid var(--edge);background:var(--dark)}
+.tools nav a:hover,footer a:hover{border-color:var(--brass);color:var(--brass)}
+#how{grid-column:1/-1;scroll-margin-top:12px}
+#how ol{padding-left:1.3em;max-width:75ch}
+#how li{display:list-item;background:none;padding:2px 0;margin:0}
+#how p{margin-top:12px;color:var(--mute);max-width:75ch}
+kbd{font:inherit;font-size:.85em;border:1px solid var(--edge);border-radius:5px;padding:0 6px;background:var(--dark)}
+footer{max-width:1180px;margin:auto;padding:18px clamp(12px,2.5vw,28px) calc(24px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;border-top:1px solid var(--edge)}
+footer p{font-family:Rye,Georgia,serif;color:var(--brass)}
+footer nav{display:flex;flex-wrap:wrap;gap:8px}

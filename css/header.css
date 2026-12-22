@@ -1,0 +1,3 @@
+header{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
+h1{font:400 clamp(1.7rem,4vw,2.6rem)/1.2 Rye,Georgia,serif;color:var(--brass);text-shadow:0 3px 0 #000}
+.day{flex:1;min-width:180px;max-width:300px;font-size:.85rem;color:var(--mute)}
